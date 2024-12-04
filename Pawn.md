@@ -15,7 +15,7 @@ There is _plenty_ of more getters that can be used for level validation, but the
 | isDrowning         | boolean               | Is the pawn currently in water?           |
 | isFinished         | boolean               | Has the pawn already ended their routine? |
 | isHoldingRessource | boolean               | Does it hold a resource currently         |
-| heldResource       | Resource \| undefined | Links to the Ressource it is holding      |
+| heldResource       | [Ressource](https://github.com/MilanFox/By-Royal-Decree/wiki/Ressource) \| undefined | Links to the Ressource it is holding      |
 
 # User-Relevant Methods
 
