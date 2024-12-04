@@ -10,7 +10,7 @@ There is _plenty_ of more getters that can be used for level validation, but the
 | ------------------ | --------------------- | ----------------------------------------- |
 | x                  | number                | Position on the Grid                      |
 | y                  | number                | Position on the Grid                      |
-| name               | "pawn"                |                                           |
+| name               | "knight"              |                                           |
 | color              | string                | Hex Color including pound sign, "#------" |
 | isDrowning         | boolean               | Is the pawn currently in water?           |
 | isFinished         | boolean               | Has the pawn already ended their routine? |
