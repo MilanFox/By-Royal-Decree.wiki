@@ -8,8 +8,8 @@ There is _plenty_ of more getters that can be used for level validation, but the
 
 | Name               | Type                  | Comment                                   |
 | ------------------ | --------------------- | ----------------------------------------- |
-| x                  | number                |                                           |
-| y                  | number                |                                           |
+| x                  | number                | Position on the Grid                      |
+| y                  | number                | Position on the Grid                      |
 | name               | "pawn"                |                                           |
 | color              | string                | Hex Color including pound sign, "#------" |
 | isDrowning         | boolean               | Is the pawn currently in water?           |
