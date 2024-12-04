@@ -1,6 +1,25 @@
+# Motivation
+
 Pawns are your standard footfolk. They are able to gather resources, set up buildings and basic tasks like that, but they are fully defenseless.
 
-# Abilities
+# User-Relevant Getters
+
+There is _plenty_ of more getters that can be used for level validation, but they very certainly not relevant in game, so they are not listed here.
+
+| Name               | Type                  | Comment                                   |
+| ------------------ | --------------------- | ----------------------------------------- |
+| x                  | number                |                                           |
+| y                  | number                |                                           |
+| name               | "pawn"                |                                           |
+| color              | string                | Hex Color including pound sign, "#------" |
+| isDrowning         | boolean               | Is the pawn currently in water?           |
+| isFinished         | boolean               | Has the pawn already ended their routine? |
+| isHoldingRessource | boolean               | Does it hold a resource currently         |
+| heldResource       | Resource \| undefined | Links to the Ressource it is holding      |
+
+# User-Relevant Methods
+
+There is _plenty_ of more methods that are used for sprite rendering, etc., but they very certainly not relevant in game, so they are not listed here.
 
 ## walk()
 
