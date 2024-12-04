@@ -78,7 +78,7 @@ There is _plenty_ of more methods that are used for sprite rendering etc., but t
         </tr>
         <tr>
           <th>Return Type</th>
-          <td>[FeelData](https://github.com/MilanFox/By-Royal-Decree/wiki/Other-Types#feeldata)</td>
+          <td><a href="https://github.com/MilanFox/By-Royal-Decree/wiki/Other-Types#feeldata">Feel Data</a></td>
         </tr>
       </table>
     </td>
