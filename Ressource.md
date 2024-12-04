@@ -10,6 +10,6 @@ There is _plenty_ of more getters that can be used for level validation, but the
 | ------------------ | ------------------------ | ----------------------------------------- |
 | x                  | number                   | Position on the Grid                      |
 | y                  | number                   | Position on the Grid                      |
-| name               | "gold" | "meat" | "wood" |                                           |
+| name               | "gold" \| "meat" \| "wood" |                                           |
 | isBeingHeld        | boolean                  |                                           |
 | heldBy             | [Pawn](https://github.com/MilanFox/By-Royal-Decree/wiki/Pawn) \| undefined                    | Pointer to the Pawn instance holding it   |
