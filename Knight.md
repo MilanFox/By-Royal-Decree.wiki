@@ -1,6 +1,23 @@
+# Motivation
+
 Knights are your heavy hitters. They aren't really suited for unskilled labor, but they can defend themselves pretty good.
 
-# Abilities
+# User-Relevant Getters
+
+There is _plenty_ of more getters that can be used for level validation, but they very certainly not relevant in game, so they are not listed here.
+
+| Name               | Type                  | Comment                                   |
+| ------------------ | --------------------- | ----------------------------------------- |
+| x                  | number                | Position on the Grid                      |
+| y                  | number                | Position on the Grid                      |
+| name               | "pawn"                |                                           |
+| color              | string                | Hex Color including pound sign, "#------" |
+| isDrowning         | boolean               | Is the pawn currently in water?           |
+| isFinished         | boolean               | Has the pawn already ended their routine? |
+
+# User-Relevant Methods
+
+There is _plenty_ of more methods that are used for sprite rendering etc., but they very certainly not relevant in game, so they are not listed here.
 
 ## walk()
 
